@@ -1,20 +1,20 @@
 {
-  "name": "oslo_utils",
-  "package": "oslo.utils",
-  "version": "1.0.0",
-  "title": "مكتبة oslo_utils — مكتبة oslo_utils للغة APL للغة APL",
-  "description": "مكتبة oslo_utils للغة APL. كلمات عربية للغة APL تلف حزمة oslo_utils.",
-  "entry": "oslo_utils_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "oslo.utils"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "oslo_utils"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-oslo_utils"
+ "name": "oslo_utils",
+ "package": "oslo.utils",
+ "version": "1.0.0",
+ "title": "مكتبة oslo_utils للغة APL",
+ "description": "مكتبة oslo_utils للغة APL. كلمات عربية للغة APL تلف حزمة oslo_utils.",
+ "entry": "oslo_utils_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "oslo.utils"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "oslo_utils"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-oslo_utils"
 }
